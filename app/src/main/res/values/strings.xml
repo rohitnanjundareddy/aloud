@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Aloud</string>
+    <style name="Theme.FreeTTS" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
